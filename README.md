@@ -72,16 +72,21 @@ Building AI-powered systems, data platforms, and intelligent learning products.
 
 ---
 
-# 🧩 Featured Projects
+# 🚀 Featured AI Engineering Projects
 
-| Project | Description |
-|------|-------------|
-| **CognitiaX AI** | AI-native learning operating system |
-| **AI LMS Platform** | Scalable learning platform built with NestJS + Next.js |
-| **Decision Intelligence Framework** | Framework-first AI learning architecture |
-| **AI Trading Bot Research** | AI/ML experimentation for algorithmic trading |
+| Project | Technical Focus | Repository |
+|---|---|---|
+| Enterprise Hybrid Search & Grounded RAG | BM25, Dense Retrieval, RRF, Citation Validation, Retrieval Evaluation | [View Code](https://github.com/Leonidus786/enterprise-hybrid-search) |
+| AI Hiring Copilot | Generative AI and Recruitment Workflows | [View Code](https://github.com/Leonidus786/ai_hiring_copilot) |
+| Self-Correcting LangGraph State Machine | Agentic Workflows and State Management | [View Code](https://github.com/Leonidus786/Self-Correcting-LangGraph-State-Machine) |
+| Multi-Agent Research Assistant | Multi-Agent Orchestration | [View Code](https://github.com/Leonidus786/Multi-Agent-Research-Assistant) |
+| RAG Engineering Lab | Retrieval-Augmented Generation Experiments | [View Code](https://github.com/Leonidus786/rag-engineering-lab) |
+| Customer Churn Intelligence | Predictive Modeling and Machine Learning | [View Code](https://github.com/Leonidus786/customer-churn-intelligence) |
 
----
+### 🌐 Professional Portfolio
+
+[![Portfolio](https://img.shields.io/badge/Explore_My-AI_Engineering_Portfolio-14B8A6?style=for-the-badge)](https://leonidus786.github.io/)
+
 
 
 # 📊 GitHub Stats
